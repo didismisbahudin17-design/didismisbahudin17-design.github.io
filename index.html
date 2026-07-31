@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Potrofolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Fauna+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DM<span>Porto</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="section">
+        <div class="hero-content">
+            <div class="profile-frame">
+            <img src="Profil_jpg.png" class="profile-img">
+            </div>
+            <h2>Halo, Saya Didis Misbahudin</h2>
+            <p>Seorang siswa kelas 10 SMK jurusan PPLG yang fokus pada Pembuatan Web. Lumayan mahir dalam menggunakan HTML, CSS, dan JavaScript. Saya suka bermain game Mobile Legends, dan juga suka belajar tentang saham dan trading.</p>
+        </div> 
+    </section>
+    
+        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/38Tzg945jbin8ZjQYqLRDB?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <p>Ini adalah playlist lagu yang saya suka dengarkan di spotify. Coba pilih salah satu lagu dan play.</p>
+
+    <section id="skill" class="section">
+        <h2>Skill</h2>
+        <div class="skill-container">
+            <div class="skill-card">
+            <!-- Logo HTML -->
+            <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582748_1280.png" alt="Logo HTML">    
+                <p>HTML</p>
+            </div>
+            <div class="skill-card">
+            <!-- Logo CSS -->
+            <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582747_1280.png" alt="Logo CSS">
+                <p>CSS</p>
+            </div>
+            <div class="skill-card">
+            <!-- Logo JavaScript -->
+               <img src="https://cdn.pixabay.com/photo/2015/04/23/17/41/javascript-736400_1280.png" alt="Logo JS">
+                <p>JavaScript </p>
+            </div>
+            <div class="skill-card">
+            <!-- Logo Mobile Legends -->
+            <img src="https://discord.do/wp-content/uploads/2025/02/Mobile-Legends-Bang-Bang-Discord-server.jpg">
+                <p>Mobile Legends</p>
+            </div>
+            <div class="skill-card">
+            <!-- Logo Tradingview-->
+             <img src="https://crystalpng.com/wp-content/uploads/2025/03/tradingview-logo-1024x1024.png">
+                <p>TradingView</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <img src="Nilai_jpg.png" class="gallery-item">
+            <img src="Buku_jpg.png" class="gallery-item">
+            <img src="Crypto_jpg.png" class="gallery-item">
+            <img src="Sertifikat 1_jpg.jpg" class="gallery-item">
+            <img src="Sertifikat 2_jpg.jpeg" class="gallery-item">
+            <img src="Mlbb 1_jpg.jpg" class="gallery-item">
+            <img src="Mlbb 2_jpg.jpg" class="gallery-item">
+            <img src="MetaTrader 1_jpg.jpg" class="gallery-item">
+            <img src="MetaTrader 2_jpg.jpg" class="gallery-item">
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <div class="form-container">
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Masukkan Nama Anda" required>
+                <input type="email" id="email" placeholder="Masukkan Email Anda" required>
+                <textarea id="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+    
+    <p>Scan Qr code:</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.instagram.com/ddss_msbhdn?utm_source=qr&igsh=MW40ODlmeHJuOG9zcg==" alt="QR Code Instagram">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/qr/TTC36LS3YLJTP1" alt="QR Code WhatsApp">
+
+    <button id="scrollTop" title="Go to top">↑</button>
+
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="imgFull">
+        <p id="description"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
